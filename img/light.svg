@@ -47,23 +47,23 @@ text, tspan {white-space: pre;}
 </text>
 <!-- meteors: N. Taurids, Geminids -->
 <style>
-@keyframes meteor0 { 0% {transform: translate(0px, 0px); opacity: 0} 0.47% {opacity: 1} 3.14% {transform: translate(-27.9px, -57.5px); opacity: 0} 100% {transform: translate(-27.9px, -57.5px); opacity: 0} }
-@keyframes meteor1 { 0% {transform: translate(0px, 0px); opacity: 0} 0.97% {opacity: 1} 6.49% {transform: translate(-99.6px, 57.4px); opacity: 0} 100% {transform: translate(-99.6px, 57.4px); opacity: 0} }
-@keyframes meteor2 { 0% {transform: translate(0px, 0px); opacity: 0} 1.36% {opacity: 1} 9.10% {transform: translate(-60.9px, 18.6px); opacity: 0} 100% {transform: translate(-60.9px, 18.6px); opacity: 0} }
-@keyframes meteor3 { 0% {transform: translate(0px, 0px); opacity: 0} 0.82% {opacity: 1} 5.45% {transform: translate(-90.1px, 43.5px); opacity: 0} 100% {transform: translate(-90.1px, 43.5px); opacity: 0} }
+@keyframes meteor0 { 0% {transform: translate(0px, 0px); opacity: 0} 0.95% {opacity: 1} 6.37% {transform: translate(-7.7px, -104.9px); opacity: 0} 100% {transform: translate(-7.7px, -104.9px); opacity: 0} }
+@keyframes meteor1 { 0% {transform: translate(0px, 0px); opacity: 0} 0.91% {opacity: 1} 6.04% {transform: translate(-74.8px, 26.4px); opacity: 0} 100% {transform: translate(-74.8px, 26.4px); opacity: 0} }
+@keyframes meteor2 { 0% {transform: translate(0px, 0px); opacity: 0} 0.74% {opacity: 1} 4.96% {transform: translate(-96.2px, 34.6px); opacity: 0} 100% {transform: translate(-96.2px, 34.6px); opacity: 0} }
+@keyframes meteor3 { 0% {transform: translate(0px, 0px); opacity: 0} 1.06% {opacity: 1} 7.04% {transform: translate(-73.6px, 38.6px); opacity: 0} 100% {transform: translate(-73.6px, 38.6px); opacity: 0} }
 .meteor {opacity: 0;}
 @media (prefers-reduced-motion: reduce) {.meteor {animation: none !important;}}
 </style>
 <defs>
-<linearGradient id="meteorGrad0" gradientUnits="userSpaceOnUse" x1="25.5" y1="52.4" x2="0" y2="0"><stop offset="0" stop-color="#57606a" stop-opacity="0"/><stop offset="1" stop-color="#57606a" stop-opacity="1"/></linearGradient>
-<linearGradient id="meteorGrad1" gradientUnits="userSpaceOnUse" x1="59.1" y1="-34.0" x2="0" y2="0"><stop offset="0" stop-color="#57606a" stop-opacity="0"/><stop offset="1" stop-color="#57606a" stop-opacity="1"/></linearGradient>
-<linearGradient id="meteorGrad2" gradientUnits="userSpaceOnUse" x1="85.6" y1="-26.2" x2="0" y2="0"><stop offset="0" stop-color="#57606a" stop-opacity="0"/><stop offset="1" stop-color="#57606a" stop-opacity="1"/></linearGradient>
-<linearGradient id="meteorGrad3" gradientUnits="userSpaceOnUse" x1="45.4" y1="-21.9" x2="0" y2="0"><stop offset="0" stop-color="#57606a" stop-opacity="0"/><stop offset="1" stop-color="#57606a" stop-opacity="1"/></linearGradient>
+<linearGradient id="meteorGrad0" gradientUnits="userSpaceOnUse" x1="4.0" y1="53.9" x2="0" y2="0"><stop offset="0" stop-color="#57606a" stop-opacity="0"/><stop offset="1" stop-color="#57606a" stop-opacity="1"/></linearGradient>
+<linearGradient id="meteorGrad1" gradientUnits="userSpaceOnUse" x1="39.5" y1="-13.9" x2="0" y2="0"><stop offset="0" stop-color="#57606a" stop-opacity="0"/><stop offset="1" stop-color="#57606a" stop-opacity="1"/></linearGradient>
+<linearGradient id="meteorGrad2" gradientUnits="userSpaceOnUse" x1="59.5" y1="-21.4" x2="0" y2="0"><stop offset="0" stop-color="#57606a" stop-opacity="0"/><stop offset="1" stop-color="#57606a" stop-opacity="1"/></linearGradient>
+<linearGradient id="meteorGrad3" gradientUnits="userSpaceOnUse" x1="52.6" y1="-27.6" x2="0" y2="0"><stop offset="0" stop-color="#57606a" stop-opacity="0"/><stop offset="1" stop-color="#57606a" stop-opacity="1"/></linearGradient>
 </defs>
-<g transform="translate(101.1 334.3)"><g class="meteor" style="animation: meteor0 23.0s linear 17.5s infinite both"><line x1="25.5" y1="52.4" x2="0" y2="0" stroke="url(#meteorGrad0)" stroke-width="1.5" stroke-linecap="round"/></g></g>
-<g transform="translate(45.9 145.4)"><g class="meteor" style="animation: meteor1 11.2s linear 9.7s infinite both"><line x1="59.1" y1="-34.0" x2="0" y2="0" stroke="url(#meteorGrad1)" stroke-width="1.5" stroke-linecap="round"/></g></g>
-<g transform="translate(68.6 233.9)"><g class="meteor" style="animation: meteor2 10.2s linear 4.6s infinite both"><line x1="85.6" y1="-26.2" x2="0" y2="0" stroke="url(#meteorGrad2)" stroke-width="1.5" stroke-linecap="round"/></g></g>
-<g transform="translate(137.3 188.0)"><g class="meteor" style="animation: meteor3 16.1s linear 14.1s infinite both"><line x1="45.4" y1="-21.9" x2="0" y2="0" stroke="url(#meteorGrad3)" stroke-width="1.5" stroke-linecap="round"/></g></g>
+<g transform="translate(234.4 256.7)"><g class="meteor" style="animation: meteor0 13.3s linear 9.9s infinite both"><line x1="4.0" y1="53.9" x2="0" y2="0" stroke="url(#meteorGrad0)" stroke-width="1.5" stroke-linecap="round"/></g></g>
+<g transform="translate(212.9 91.5)"><g class="meteor" style="animation: meteor1 13.3s linear 2.2s infinite both"><line x1="39.5" y1="-13.9" x2="0" y2="0" stroke="url(#meteorGrad1)" stroke-width="1.5" stroke-linecap="round"/></g></g>
+<g transform="translate(89.8 43.9)"><g class="meteor" style="animation: meteor2 12.5s linear 6.1s infinite both"><line x1="59.5" y1="-21.4" x2="0" y2="0" stroke="url(#meteorGrad2)" stroke-width="1.5" stroke-linecap="round"/></g></g>
+<g transform="translate(313.2 354.5)"><g class="meteor" style="animation: meteor3 13.1s linear 9.5s infinite both"><line x1="52.6" y1="-27.6" x2="0" y2="0" stroke="url(#meteorGrad3)" stroke-width="1.5" stroke-linecap="round"/></g></g>
 <path d="M 15 530 L 15 528 L 30 527 L 44 525 L 58 522 L 72 518 L 86 512 L 100 504 L 114 493 L 126 482 L 138 489 L 150 478 L 162 467 L 174 477 L 186 464 L 198 480 L 210 460 L 222 474 L 234 456 L 246 480 L 258 461 L 270 487 L 282 468 L 294 494 L 308 482 L 324 491 L 340 499 L 356 506 L 372 512 L 390 515 L 420 517 L 455 513 L 490 516 L 530 510 L 575 517 L 620 511 L 668 518 L 720 512 L 774 519 L 830 514 L 888 520 L 940 516 L 970 522 L 970 530 Z" fill="#57606a"/>
 <line x1="398" y1="204" x2="398" y2="284" stroke="#c2cfde" stroke-width="2"/>
 <circle cx="398" cy="204" r="4" class="currentWorkColor"/>
@@ -72,7 +72,7 @@ text, tspan {white-space: pre;}
 <text x="390" y="30" fill="#c9d1d9">
     <tspan x="390" y="30">steven@raintrout</tspan> ——————————————————————————————————————————
     <tspan x="390" y="50" class="cc">. </tspan><tspan class="key">OS</tspan>:<tspan class="cc"> .......................... </tspan><tspan class="value">OS X 14, Linux, Android 17</tspan>
-    <tspan x="390" y="70" class="cc">. </tspan><tspan class="key">Uptime</tspan>:<tspan class="cc"> .................................... </tspan><tspan class="value">28y 10mo 19d</tspan>
+    <tspan x="390" y="70" class="cc">. </tspan><tspan class="key">Uptime</tspan>:<tspan class="cc"> .................................... </tspan><tspan class="value">28y 10mo 20d</tspan>
     <tspan x="390" y="90" class="cc">. </tspan><tspan class="key">Host</tspan>:<tspan class="cc"> ....................................... </tspan><tspan class="value">Synthpop.ai</tspan>
     <tspan x="390" y="110" class="cc">. </tspan><tspan class="key">Kernel</tspan>:<tspan class="cc"> .............................. </tspan><tspan class="value">Senior AI Engineer</tspan>
     <tspan x="390" y="130" class="cc">. </tspan><tspan class="key">IDE</tspan>:<tspan class="cc"> .......................... </tspan><tspan class="value">Alacritty, VSCode, Claude</tspan>
@@ -91,9 +91,9 @@ text, tspan {white-space: pre;}
     <tspan x="390" y="390" class="cc">. </tspan><tspan class="key">Other</tspan>:<tspan class="cc"> ............................. </tspan><tspan class="value">Running, Astro, HEMA</tspan>
     <tspan x="390" y="410"></tspan>
     <tspan x="390" y="430">- Stats</tspan> ———————————————————————————————————————————————————
-    <tspan x="390" y="450" class="cc">. </tspan><tspan class="key">Miles (hiked)</tspan>:<tspan class="cc"> .... </tspan><tspan class="value">246.8</tspan><tspan class="cc" xml:space="preserve">     . </tspan><tspan class="key">Miles (ran)</tspan>:<tspan class="cc"> ...... </tspan><tspan class="value">815.3</tspan>
-    <tspan x="390" y="470" class="cc">. </tspan><tspan class="key">Elevation Gain</tspan>:<tspan class="cc"> .. </tspan><tspan class="value">101306</tspan><tspan class="cc" xml:space="preserve">     . </tspan><tspan class="key">YTD Activities</tspan>:<tspan class="cc"> ..... </tspan><tspan class="value">170</tspan>
-    <tspan x="390" y="490" class="cc">. </tspan><tspan class="key">Last Activity</tspan>:<tspan class="cc"> ......................... </tspan><tspan class="value">Livermore - Base</tspan>
+    <tspan x="390" y="450" class="cc">. </tspan><tspan class="key">Miles (hiked)</tspan>:<tspan class="cc"> .... </tspan><tspan class="value">246.8</tspan><tspan class="cc" xml:space="preserve">     . </tspan><tspan class="key">Miles (ran)</tspan>:<tspan class="cc"> ...... </tspan><tspan class="value">821.5</tspan>
+    <tspan x="390" y="470" class="cc">. </tspan><tspan class="key">Elevation Gain</tspan>:<tspan class="cc"> .. </tspan><tspan class="value">101415</tspan><tspan class="cc" xml:space="preserve">     . </tspan><tspan class="key">YTD Activities</tspan>:<tspan class="cc"> ..... </tspan><tspan class="value">171</tspan>
+    <tspan x="390" y="490" class="cc">. </tspan><tspan class="key">Last Activity</tspan>:<tspan class="cc"> ........................ </tspan><tspan class="value">Livermore Running</tspan>
     <tspan x="390" y="510" class="cc">. </tspan><tspan class="key">Current Objective</tspan>:<tspan class="cc"> .............. </tspan><tspan class="value">Livermore Half Marathon</tspan>
     <tspan x="390" y="530"></tspan>
 </text>
