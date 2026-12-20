@@ -1,7 +1,7 @@
 {
   "data": {
-    "as_of": "2026-12-18",
-    "generated_at": "2026-12-18T12:53:29.647716+00:00",
+    "as_of": "2026-12-19",
+    "generated_at": "2026-12-19T12:19:16.314810+00:00",
     "monthly_miles": [
       {
         "all": 59.8,
@@ -81,43 +81,43 @@
         "walk": 12.3
       },
       {
-        "all": 33.3,
+        "all": 38.6,
         "hike": 0.0,
         "month": "2026-12",
-        "run": 33.3,
+        "run": 38.6,
         "walk": 0.0
       }
     ],
     "most_recent_activity": {
-      "date": "2026-12-16",
-      "duration_minutes": 62.0,
-      "elevation_gain_feet": 95,
-      "miles": 4.9,
-      "title": "Livermore - Base",
+      "date": "2026-12-18",
+      "duration_minutes": 63.5,
+      "elevation_gain_feet": 82,
+      "miles": 5.3,
+      "title": "Livermore Running",
       "type": "run"
     },
     "status": "ok",
     "year": 2026,
     "ytd": {
       "activity_counts": {
-        "all": 176,
+        "all": 177,
         "hike": 37,
-        "run": 118,
+        "run": 119,
         "walk": 17
       },
       "elevation_gain_feet": {
-        "all": 101943,
+        "all": 102025,
         "hike": 57652,
-        "run": 21788,
+        "run": 21870,
         "walk": 1365
       },
       "miles": {
-        "all": 1233.5,
+        "all": 1238.8,
         "hike": 246.8,
-        "run": 848.6,
+        "run": 853.9,
         "walk": 73.7
       }
     }
   },
-  "timestamp": "2026-12-19T09:46:17.994752+00:00"
+  "timestamp": "2026-12-20T09:50:42.939149+00:00"
 }
